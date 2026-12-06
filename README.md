@@ -1,41 +1,35 @@
-# ⛷️ Alpine Rush & DIN Calibration Tool
+# 📱 Guía Paso a Paso de Instalación - Alpine Rush Free Edition (APK)
 
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
-![Node.js](https://img.shields.io/badge/Node.js-Backend-green.svg)
-![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-green.svg)
-
-An open-source software suite featuring **Alpine Rush**, a 2D skiing arcade project, alongside an integrated **ISO 11088 DIN Setting Calculator** designed to determine precise ski binding release values based on user physical metrics and skier profiles.
+Esta carpeta contiene la secuencia gráfica completa con las capturas de pantalla de soporte para la instalación guiada de **Alpine Rush Free Edition** en dispositivos Android.
 
 ---
 
-## 🚀 Key Features
+## 📸 Secuencia Visual de Instalación
 
-* **DIN Safety Calibration Tool:** Calculates recommended binding DIN settings by evaluating skier weight, height, age, boot sole length (BSL), and skier type (I, II, III).
-* **2D Arcade Game Mechanics:** Built with Object-Oriented Programming (OOP) principles, handling custom sprites, rendering loops, and user inputs.
-* **Backend Server Integration:** Includes a Node.js server (`server.js`) for managing network requests, data endpoints, and web assets.
-* **Android Packaging:** Contains pre-compiled APK builds for mobile deployment and testing.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-* **Languages:** Python 3, JavaScript (Node.js), HTML5/CSS3
-* **Backend & Environment:** Node.js, Express, Linux Mint (CLI)
-* **Architecture:** Object-Oriented Programming (OOP), Modular Design
-* **Version Control:** Git, GitHub
+| Paso | Imagen | Instrucción / Acción requerida |
+| :---: | :---: | :--- |
+| **01** | `paso1_descarga.png` | **Seleccionar APK:** Tocar sobre el botón/archivo verde que dice `AlpineRush-FreeEdition.apk`. |
+| **02** | `paso2_abrir.png` | **Permiso de origen:** Si aparece el cartel de advertencia, presionar en la parte inferior donde indica **"Abrir archivo"**. |
+| **03** | `paso3_instalar.png` | **Confirmar instalación:** En la ventana emergente "¿Deseas instalar esta app?", presionar **"Instalar"**. |
+| **04** | `paso4_analizar.png` | **Escaneo de Google Play Protect:** Al solicitar la verificación de seguridad, presionar **"Analizar app"**. |
+| **05** | `paso5_confirmar.png` | **Verificación completada:** Una vez confirmado que la app es segura, presionar **"Instalar"**. |
+| **06** | `paso6_abrir_app.png` | **Abrir la app:** Al finalizar la instalación ("Se instaló la app"), presionar **"Abrir"**. |
+| **07** | `paso7_contador.png` | **Pantalla publicitaria:** Observar el número de versión/contador en el círculo de la esquina superior derecha. |
+| **08** | `paso8_cerrar_x.png` | **Entrar al menú:** Tocar en la **X** de la esquina superior derecha para cerrar el aviso promocional. |
+| **09** | `paso9_listo_jugar.png` | **¡Listo para usar!:** Seleccionar **SKIA MAN** para calibración de fijaciones o **ALPINE RUSH** para jugar. |
 
 ---
 
-## 📂 Repository Structure
+## 🛠️ Cómo vincular esta guía en el README.md principal de tu proyecto
 
-```text
-ski-din/
-├── AlpineRush-SkiaMan22.apk   # Pre-compiled Android application package
-├── server.js                  # Node.js backend server
-├── public/                    # Web assets, HTML templates, and JS scripts
-│   ├── index.html
-│   └── units.js
-└── README.md                  # Project documentation
-# ski-rush
-A 2D game built in Python using Object-Oriented Programming (OOP), featuring custom graphics/sprites and published under the MIT License on GitHub. It includes an integrated DIN setting calculator tool to calibrate ski bindings based on user metrics (weight, height, boot sole length, and skier type).
+Podés agregar la sección de instalación en el `README.md` de la raíz de tu repositorio `ski-rush` usando la siguiente estructura en Markdown:
+
+```markdown
+### 🚀 Instalación en Android (APK)
+
+Para instalar **Alpine Rush Free Edition**, seguí los 9 pasos ilustrados disponibles en [`docs/instalacion-paso-a-paso/`](docs/instalacion-paso-a-paso/):
+
+1. **Descargar y abrir:** Seleccioná `AlpineRush-FreeEdition.apk` y tocá **"Abrir archivo"**.
+2. **Instalar y verificar:** Aceptá los permisos de Play Protect y tocá **"Instalar"**.
+3. **Iniciar app:** Presioná la **X** en la parte superior derecha de la pantalla promocional inicial para acceder al menú principal.
+```
